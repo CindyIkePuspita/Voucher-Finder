@@ -1,10 +1,9 @@
 # PRODUCT REQUIREMENTS DOCUMENT (PRD)
 
-## Voucher Finder
-
+**Fitur:** Voucher Finder  
 **Versi:** 1.0  
 **Status:** Draft  
-**Jenis Produk:** Aplikasi web pendukung pencarian produk berdasarkan voucher promo
+**Jenis Produk:** Fitur web pendukung pencarian produk berdasarkan voucher promo
 
 ---
 
@@ -18,7 +17,7 @@ Namun, berdasarkan hasil analisis pengguna pada worksheet sebelumnya, masih dite
 
 Selain itu, pengguna juga mengalami kebingungan ketika voucher tidak dapat digunakan pada produk tertentu karena belum memahami persyaratan yang belum terpenuhi. Setelah memilih produk, pengguna masih perlu memeriksa kembali apakah voucher berhasil diterapkan dan apakah potongan harga sudah masuk ke dalam total pembayaran.
 
-Permasalahan tersebut paling terlihat pada tahap *During* dalam User Journey Map, yaitu ketika pengguna berusaha menemukan produk yang sesuai dengan voucher. Tahap ini menjadi *Moment of Truth* karena pengguna harus melakukan pemeriksaan produk secara berulang dan belum memahami alasan voucher tidak dapat digunakan.
+Permasalahan tersebut paling terlihat pada tahap during dalam User Journey Map, yaitu ketika pengguna berusaha menemukan produk yang sesuai dengan voucher. Tahap ini menjadi Moment of Truth karena pengguna harus melakukan pemeriksaan produk secara berulang dan belum memahami alasan voucher tidak dapat digunakan.
 
 Oleh karena itu, dikembangkan Voucher Finder, yaitu aplikasi web pendukung yang dirancang untuk membantu pengguna menemukan produk berdasarkan persyaratan voucher yang dipilih. Aplikasi ini menyediakan informasi syarat voucher, daftar produk yang sesuai, penjelasan apabila produk tidak memenuhi persyaratan, serta informasi simulasi potongan harga dan total pembayaran.
 
@@ -118,7 +117,7 @@ Voucher Finder dikembangkan dengan tujuan sebagai berikut:
 
 ## 5. Functional Requirements
 
-### FR-01: Menampilkan Daftar Voucher
+### FR-01: Manampilkan Daftar Voucher
 
 Sistem harus menyediakan halaman yang menampilkan daftar voucher promo yang tersedia di dalam aplikasi.
 
@@ -306,24 +305,24 @@ Fitur yang tidak termasuk dalam ruang lingkup pengembangan Voucher Finder adalah
 
 ### Assumptions
 
-1. Pengguna merupakan pembeli atau pengguna Tokopedia yang tertarik menggunakan voucher promo.
-2. Aplikasi dikembangkan sebagai aplikasi web pendukung untuk membantu pencarian produk berdasarkan persyaratan voucher.
-3. Data voucher dan produk pada tahap awal disediakan melalui data contoh atau dimasukkan ke dalam sistem.
-4. Informasi persyaratan voucher digunakan sebagai dasar proses pencocokan produk.
-5. Hasil pemeriksaan dan perhitungan potongan harga merupakan simulasi berdasarkan data yang tersedia.
-6. Aplikasi tidak melakukan transaksi atau pembayaran secara langsung melalui Tokopedia.
-7. Informasi yang ditampilkan belum tentu mencerminkan kondisi voucher dan produk Tokopedia secara real-time.
+- Pengguna merupakan pembeli atau pengguna Tokopedia yang tertarik menggunakan voucher promo.
+- Aplikasi dikembangkan sebagai aplikasi web pendukung untuk membantu pencarian produk berdasarkan persyaratan voucher.
+- Data voucher dan produk pada tahap awal disediakan melalui data contoh atau dimasukkan ke dalam sistem.
+- Informasi persyaratan voucher digunakan sebagai dasar proses pencocokan produk.
+- Hasil pemeriksaan dan perhitungan potongan harga merupakan simulasi berdasarkan data yang tersedia.
+- Aplikasi tidak melakukan transaksi atau pembayaran secara langsung melalui Tokopedia.
+- Informasi yang ditampilkan belum tentu mencerminkan kondisi voucher dan produk Tokopedia secara real-time.
 
 ### Dependencies
 
 Pengembangan Voucher Finder membutuhkan:
 
-1. Database untuk menyimpan informasi voucher dan produk.
-2. Data voucher yang memuat syarat dan ketentuan penggunaan.
-3. Data produk yang memuat nama, harga, kategori, dan informasi lain yang diperlukan untuk proses pencocokan.
-4. Mekanisme pencocokan produk dengan persyaratan voucher.
-5. Mekanisme perhitungan simulasi potongan harga.
-6. Antarmuka aplikasi web untuk menampilkan informasi voucher, produk, dan hasil pemeriksaan.
+- Database untuk menyimpan informasi voucher dan produk.
+- Data voucher yang memuat syarat dan ketentuan penggunaan.
+- Data produk yang memuat nama, harga, kategori, dan informasi lain yang diperlukan untuk proses pencocokan.
+- Mekanisme pencocokan produk dengan persyaratan voucher.
+- Mekanisme perhitungan simulasi potongan harga.
+- Antarmuka aplikasi web untuk menampilkan informasi voucher, produk, dan hasil pemeriksaan.
 
 ---
 
