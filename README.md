@@ -2,9 +2,13 @@
 Aplikasi web pendukung untuk membantu pengguna menemukan produk berdasarkan persyaratan voucher promo.
 
 PRODUCT REQUIREMENTS DOCUMENT (PRD)
+
 Fitur: Voucher Finder
+
 Versi: 1.0
+
 Status: Draft
+
 Jenis Produk: Fitur web pendukung pencarian produk berdasarkan voucher promo
 
 1. Product Overview
