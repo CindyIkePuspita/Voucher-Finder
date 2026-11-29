@@ -4,7 +4,6 @@ Aplikasi web pendukung untuk membantu pengguna menemukan produk berdasarkan pers
 PRODUCT REQUIREMENTS DOCUMENT (PRD)
 
 Fitur: Voucher Finder
-
 Versi: 1.0
 
 Status: Draft
