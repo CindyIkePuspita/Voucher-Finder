@@ -7,9 +7,11 @@
 
 ## 🌐 Live Demo
 
-Aplikasi Voucher Finder sudah dapat diakses secara online melalui Vercel:
+Aplikasi Voucher Finder dapat diakses melalui link berikut:
 
-**[Buka Aplikasi Voucher Finder](https://voucher-finder.vercel.app/)**
+**[Buka Voucher Finder](https://voucher-finder.vercel.app/)**
+
+Deployment menggunakan Vercel.
 
 ---
 
