@@ -9,3 +9,10 @@
 - Menentukan functional requirements dan non-functional requirements.
 - Mendefinisikan business rules, user stories, dan ruang lingkup produk.
 - Menentukan asumsi, dependensi, deliverables, dan product acceptance criteria.
+
+## [Deployment] - 30 November 2026
+
+### Added
+- Melakukan deployment aplikasi Voucher Finder ke Vercel.
+- Menambahkan akses aplikasi melalui link publik:
+  https://voucher-finder.vercel.app/
